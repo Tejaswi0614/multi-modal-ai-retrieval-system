@@ -1,0 +1,22 @@
+# Python
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+.env
+
+# Backend generated files
+backend/app/storage/*.faiss
+backend/app/storage/*.pkl
+backend/raw_datasets/
+backend/app/storage/images/
+
+# Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db

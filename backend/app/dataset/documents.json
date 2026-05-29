@@ -1,0 +1,34 @@
+[
+    {
+        "id": "doc_001",
+        "title": "Vehicle Search Dataset",
+        "content": "This dataset contains car, truck, ship, and airplane images for visual retrieval and transportation search.",
+        "category": "vehicle",
+        "file_type": "text",
+        "source": "preloaded_dataset"
+    },
+    {
+        "id": "doc_002",
+        "title": "Animal Image Dataset",
+        "content": "This dataset contains cat, dog, horse, deer, bird, and frog images for animal-related visual search.",
+        "category": "animals",
+        "file_type": "text",
+        "source": "preloaded_dataset"
+    },
+    {
+        "id": "doc_003",
+        "title": "Multi-Class Image Retrieval Dataset",
+        "content": "This dataset supports image search across multiple categories including vehicles, animals, birds, ships, and airplanes.",
+        "category": "image_search",
+        "file_type": "text",
+        "source": "preloaded_dataset"
+    },
+    {
+        "id": "doc_004",
+        "title": "AI Visual Search System",
+        "content": "This document explains semantic image retrieval using CLIP embeddings, FAISS vector search, and natural language queries.",
+        "category": "ai_search",
+        "file_type": "text",
+        "source": "preloaded_dataset"
+    }
+]
