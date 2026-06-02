@@ -1,4 +1,4 @@
-# Multi-Modal AI Retrieval Platform
+# Multi-Model AI Retrieval Platform
 
 This project is an **AI-powered search platform** that retrieves relevant **text documents** and **images** using natural language queries. It supports **Text Search**, **Image Search**, and **Hybrid Search** using **Sentence Transformers**, **CLIP**, **FAISS**, and **BM25 ranking**.
 
